@@ -1,0 +1,5 @@
+id,name,email,phone,address,bio
+1,John Doe,john@example.com,9876543210,"123 Main St, NY","Likes to code."
+2,Jane Smith,jane@test.com,555-0199,"456 Oak Ave, CA","Secretly a spy."
+3,Public Bot,bot@internet.com,N/A,"N/A","I am a robot."
+4,Alice Brown,alice@corp.com,111-222-3333,"789 Pine Rd, TX","Internal project lead."
